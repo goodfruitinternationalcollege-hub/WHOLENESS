@@ -1,0 +1,2 @@
+import Header from '../components/Header'
+export default function Account(){ return (<div><Header /><main className="max-w-4xl mx-auto p-6"><h1 className="text-2xl font-bold">Account</h1><p className="mt-4">This demo uses localStorage for accounts. Integrate Firebase Auth for real users.</p></main></div>) }

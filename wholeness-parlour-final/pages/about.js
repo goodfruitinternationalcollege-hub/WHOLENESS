@@ -1,0 +1,2 @@
+import Header from '../components/Header'
+export default function About(){ return (<div><Header /><main className="max-w-4xl mx-auto p-6"><h1 className="text-3xl font-bold text-[#5b3a29]">About Wholeness Parlour</h1><p className="mt-4">Wholeness Parlour exists to nourish the soul through literature, curated devotionals, and faith-inspired wear. Our mission is to equip readers with beautiful, practical resources that help them grow in purpose and joy.</p></main></div>) }

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "p1",
+    "zone": "fiction",
+    "title": "The Wandering Psalm",
+    "short": "A poetic novel of hope",
+    "price": 1200,
+    "image": "/images/book1.svg",
+    "type": "ebook"
+  },
+  {
+    "id": "p2",
+    "zone": "fiction",
+    "title": "First Light",
+    "short": "Romance & redemption",
+    "price": 800,
+    "image": "/images/book2.svg",
+    "type": "ebook"
+  },
+  {
+    "id": "e1",
+    "zone": "epamphlet",
+    "title": "Faith & Purpose \u2014 Mini",
+    "short": "Quick guide to purpose",
+    "price": 0,
+    "image": "/images/ep1.svg",
+    "type": "epamphlet"
+  },
+  {
+    "id": "b1",
+    "zone": "biblebox",
+    "title": "Bible Box \u2014 Basic",
+    "short": "Monthly devotional box",
+    "price": 2500,
+    "image": "/images/box1.svg",
+    "type": "package"
+  },
+  {
+    "id": "f1",
+    "zone": "faithwear",
+    "title": "Loved Tee (Brown)",
+    "short": "Brown tee with scripture",
+    "price": 4000,
+    "image": "/images/tee1.svg",
+    "type": "wear"
+  },
+  {
+    "id": "f2",
+    "zone": "faithwear",
+    "title": "Redeemed Hoodie",
+    "short": "Comfortable hoodie with scriptural print",
+    "price": 6500,
+    "image": "/images/hoodie1.svg",
+    "type": "wear"
+  },
+  {
+    "id": "p3",
+    "zone": "fiction",
+    "title": "Echoes of Grace",
+    "short": "Short stories collection",
+    "price": 950,
+    "image": "/images/book3.svg",
+    "type": "ebook"
+  }
+]

@@ -1,0 +1,1 @@
+export default async function handler(req,res){ const { reference } = req.body || {}; if(!reference) return res.status(400).json({error:'missing reference'}); return res.status(200).json({status:'success', reference}); }
